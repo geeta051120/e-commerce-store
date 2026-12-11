@@ -60,3 +60,13 @@ function updateCart() {
 
     document.getElementById("total").innerText = total;
 }
+function clearCart() {
+
+    cart = [];
+
+    document.getElementById("cartCount").innerText = 0;
+
+    document.getElementById("total").innerText = 0;
+
+    alert("Your cart is empty now!");
+}
